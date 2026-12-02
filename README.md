@@ -1,36 +1,166 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Maahin Portfolio
 
-First, run the development server:
+A personal portfolio website showcasing my development journey, technical skills, projects, and services as a Full Stack Developer.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## About
+
+I am a B.Sc. IT student specializing in Artificial Intelligence and Machine Learning, currently building my skills in full-stack web development.
+
+This portfolio is being developed to present my work, share my learning journey, and provide a way for visitors to connect with me.
+
+## Project Status
+
+**Status:** In Development
+
+The project is being developed with a separate frontend and backend architecture.
+
+## Technology Stack
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+
+### Backend
+- Node.js
+- Express.js
+- TypeScript
+
+### Database
+- PostgreSQL
+- Prisma ORM
+
+### Development Tools
+- Git
+- GitHub
+- VS Code
+
+## Project Structure
+
+```text
+maahin-portfolio/
+├── frontend/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   └── validators/
+│   └── prisma/
+├── database/
+│   └── prisma/
+├── docs/
+├── .github/
+├── README.md
+└── .gitignore
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Current Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Separate frontend and backend setup
+- Express.js backend API
+- PostgreSQL database integration
+- Prisma ORM configuration
+- API health check endpoint
+- Database health check endpoint
+- Contact form API for saving messages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Planned Sections
 
-## Learn More
+- Home
+- About
+- Projects
+- Skills and Technologies
+- My Journey
+- Now Learning
+- Services
+- Contact
 
-To learn more about Next.js, take a look at the following resources:
+## Projects
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The portfolio will showcase projects including:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- WoodHub
+- RentHub
+- SPICEORA
 
-## Deploy on Vercel
+## Local Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Frontend
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs at:
+
+http://localhost:3000
+
+### Backend
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+Backend runs at:
+
+http://localhost:5000
+
+### Environment Variables
+
+Create a `.env` file inside the `backend` directory.
+
+Configure the following variables:
+
+```env
+PORT=5000
+FRONTEND_URL=http://localhost:3000
+DATABASE_URL=your_postgresql_connection_string
+```
+
+Never commit your actual `.env` file or database credentials.
+
+## API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/` | Backend welcome message |
+| GET | `/api/health` | API health check |
+| GET | `/api/health/db` | Database connection check |
+| POST | `/api/contact` | Submit a contact message |
+
+## Database
+
+The project currently uses PostgreSQL with Prisma ORM.
+
+Database models include:
+
+- Admin
+- Project
+- Skill
+- ContactMessage
+
+## Documentation
+
+Additional project documentation is maintained in the `docs/` directory.
+
+## Author
+
+**Maahin Suthar**
+
+B.Sc. IT (Artificial Intelligence & Machine Learning)
+
+Gokul Global University
+
+## License
+
+This project is currently private and is not licensed for redistribution.
