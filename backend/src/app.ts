@@ -4,6 +4,7 @@ import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
 import { prisma } from "./config/prisma";
+import contactRoutes from "./routes/contact.routes";
 
 const app = express();
 
@@ -24,6 +25,9 @@ app.use(express.urlencoded({ extended: true }));
 
 // HTTP request logger
 app.use(morgan("dev"));
+
+// Contact API routes
+app.use("/api/contact", contactRoutes);
 
 // Root route
 app.get("/", (_req, res) => {
